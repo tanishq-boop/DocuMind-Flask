@@ -1,35 +1,4 @@
-# Python cache
-__pycache__/
-pycache_tmp/
-*.pyc
-
-*.pyo
-*.pyd
-
-# Environment variables - NEVER commit API keys
-.env
-*.env
-
-# Virtual environments
 venv/
-.venv/
-env/
-
-# Server logs
-*.log
-server.log
-
-# IDE settings
-.vscode/
-.idea/
-
-# OS files
-.DS_Store
-Thumbs.db
-
-# Model cache (large, downloaded at runtime)
-.cache/
-huggingface/
-
-# Temporary files
-tmp/
+__pycache__/
+uploads/
+.env
